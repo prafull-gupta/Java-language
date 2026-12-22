@@ -1,7 +1,6 @@
 # ☕ Core Java & DSA Practice Journey
 
-Hi! I'm **Prafull Gupta**, a 1st-year **B.Tech CSE** student. This repository documents my daily hands-on practice as I master **Core Java**, **Object-Oriented Programming (OOP)**, and **Data Structures & Algorithms (DSA)** on my path to becoming a Backend & Full-Stack Developer.
-
+Hi! I'm **Prafull Gupta**, a 1st-year **B.Tech CSE** student. This repository documents my daily hands-on practice.
 ---
 
 ### 🚀 Topics Covered So Far
@@ -10,10 +9,6 @@ Hi! I'm **Prafull Gupta**, a 1st-year **B.Tech CSE** student. This repository do
 - [x] Conditional Statements (`if-else`, `switch`)
 - [x] Loops & Logic Building
 - [x] Functions, Methods & Variable Scope
-- [ ] Arrays & Strings *(In Progress)*
-- [ ] Object-Oriented Programming (OOP)
-- [ ] Java Collections Framework
-- [ ] Data Structures & Algorithms (DSA)
 
 ---
 
@@ -25,4 +20,4 @@ Hi! I'm **Prafull Gupta**, a 1st-year **B.Tech CSE** student. This repository do
 ---
 
 ### 📈 Goal
-Consistently write clean, readable code every day, build strong problem-solving fundamentals, and prepare for **Java Spring Boot** backend development and software engineering internships.
+Consistently write clean, readable code every day.
