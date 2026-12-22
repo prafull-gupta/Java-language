@@ -11,7 +11,7 @@ public class VarargsVariableArguments {
     }
     static void multiple(int a,int b,String ...v){//we can take multiple strings input.
         System.out.println(Arrays.toString(v));//it prints a array of Strings.
-
-
+        // variable length arguments must be at last. 
+        //for eg. static void multiple(int a,String ...v,int b) is wrong in java
     }
 }
