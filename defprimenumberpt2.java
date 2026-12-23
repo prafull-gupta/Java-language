@@ -19,6 +19,6 @@ public class defprimenumberpt2 {
             }
             c++;
         }
-        return c*c>n;
+        return c*c>n;// when c*c>n then it gives true.
     }
 }
